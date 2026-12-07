@@ -1,0 +1,454 @@
+{
+  "signed": {
+    "_type": "targets",
+    "spec_version": "1.0.0",
+    "version": 524,
+    "expires": "2027-06-05T06:57:41.404770Z",
+    "targets": {
+      "osquery-windows-arm64.exe": {
+        "length": 18151280,
+        "hashes": {
+          "sha256": "350e5312aa325c25d9d757f301358893c0ffd20dda4928a83dae1e5413d4abe0"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793167879991,
+            "version": "5.24.0"
+          }
+        }
+      },
+      "ssagent-windows-x64.msi": {
+        "length": 23230464,
+        "hashes": {
+          "sha256": "e7d5b9faa465030119b8147b2a74aad89e40bf64fb40fdf8ddbf45cba0357cc4"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796626659369,
+            "version": "0.4.30"
+          }
+        }
+      },
+      "ssagent-windows-arm64.msi": {
+        "length": 19608576,
+        "hashes": {
+          "sha256": "bde0d78adee583f91fbf04e6dd08ba95223199a26989ae2fd800e8e3e1f45853"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796626660062,
+            "version": "0.4.30"
+          }
+        }
+      },
+      "ssagent-windows-x64.exe": {
+        "length": 23036416,
+        "hashes": {
+          "sha256": "3abf8a82f358ac621245b4879db05f3fd9ac3e7bd9c978a7486a3003d5352475"
+        },
+        "custom": {
+          "ssrmm": {
+            "critical": false,
+            "published_at_ms": 1796626655298,
+            "version": "0.4.30",
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      },
+      "ssagent-linux-x64.deb": {
+        "length": 5266944,
+        "hashes": {
+          "sha256": "7dd310c05de5417402c1ba9a4f328f2da444950e3ff065d4dea1c5c870327a24"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796626660739,
+            "version": "0.4.30"
+          }
+        }
+      },
+      "ssb-service-linux-arm64": {
+        "length": 16336648,
+        "hashes": {
+          "sha256": "1d21bd9fbb461dffe17b689acb66388e93f228194332af6242c37d189139175b"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793823354402,
+            "version": "0.0.14"
+          }
+        }
+      },
+      "osquery-macos-arm64": {
+        "length": 44658752,
+        "hashes": {
+          "sha256": "675bd615bd479b52aa983f560b53d72b10a1bf077349e94dedb97491e3886bbc"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793167880407,
+            "version": "5.24.0"
+          }
+        }
+      },
+      "ssb-service-macos-arm64": {
+        "length": 15355856,
+        "hashes": {
+          "sha256": "638bbe7d5f168b04c9136e6f60293910e379cb4d4d9c993a1b52cae4cbef935e"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793823354299,
+            "version": "0.0.14"
+          }
+        }
+      },
+      "ssb-service-windows-arm64.exe": {
+        "length": 24575488,
+        "hashes": {
+          "sha256": "dc98270a4a5b6ecf1a698709491cd7637017d705d38edccd37c1010f986fcc5c"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793823354513,
+            "version": "0.0.14"
+          }
+        }
+      },
+      "osquery-windows-x64.exe": {
+        "length": 27217776,
+        "hashes": {
+          "sha256": "b08912b6579a23bab765d7ac12ff2b0bdebdd79ffcd28dff881a6637a6422201"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793167880055,
+            "version": "5.24.0"
+          }
+        }
+      },
+      "ssagent-macos-arm64": {
+        "length": 20647440,
+        "hashes": {
+          "sha256": "e9c4d376c39cd341514735fb1563cab241c4699086eecb9e80e02334c47d518a"
+        },
+        "custom": {
+          "ssrmm": {
+            "critical": false,
+            "published_at_ms": 1796626658692,
+            "version": "0.4.30",
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      },
+      "osquery-linux-x64": {
+        "length": 34694792,
+        "hashes": {
+          "sha256": "d9c2e62dc2e6e2213f99702e5f78232b1a5a52567a04de5b368b48a6cbea9af5"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793167880153,
+            "version": "5.24.0"
+          }
+        }
+      },
+      "ssagent-macos.pkg": {
+        "length": 16786171,
+        "hashes": {
+          "sha256": "0ff5ec00be23fa369eb1b2a73878aa80a70502213148b6dec56657035d9dc3aa"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796456462621,
+            "version": "0.4.27"
+          }
+        }
+      },
+      "ssagent-windows-arm64.exe": {
+        "length": 19442688,
+        "hashes": {
+          "sha256": "78b75e758a0a6b2c68cac5b4ad6769459156f8eb481d297e4e757be5e160433a"
+        },
+        "custom": {
+          "ssrmm": {
+            "critical": false,
+            "published_at_ms": 1796626655986,
+            "version": "0.4.30",
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      },
+      "ssagent-linux-arm64.deb": {
+        "length": 4631172,
+        "hashes": {
+          "sha256": "66392b0b607a14ef51aa4e0d4d0ec98c50920a17e51c3ccd2036daedeacc0303"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796626661377,
+            "version": "0.4.30"
+          }
+        }
+      },
+      "ssb-service-macos-x64": {
+        "length": 18081616,
+        "hashes": {
+          "sha256": "ecb60675ebab0a950f82dd27d5b4631cc302d837df279c3935b5e8760b02eeb7"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793823354354,
+            "version": "0.0.14"
+          }
+        }
+      },
+      "ssagent-linux-x64.rpm": {
+        "length": 7836346,
+        "hashes": {
+          "sha256": "2455833ee93e748e83bf83ce4a900fcebafee3ce6ebfaf3646b8a511e5a1fe2b"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796456461241,
+            "version": "0.4.27"
+          }
+        }
+      },
+      "ssagent-linux-x64": {
+        "length": 19340480,
+        "hashes": {
+          "sha256": "f60967aa51ea74fb993dc4658ec3b4ddbc549634eb3878ad5ad1fd1ff906f87c"
+        },
+        "custom": {
+          "ssrmm": {
+            "critical": false,
+            "published_at_ms": 1796626656662,
+            "version": "0.4.30",
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      },
+      "ssagent-linux-arm64.rpm": {
+        "length": 7341294,
+        "hashes": {
+          "sha256": "51a925ea5b57f98f69c3eac98372d8fccf199aacdfbb9cb1396575e0ddcb853f"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1796456461931,
+            "version": "0.4.27"
+          }
+        }
+      },
+      "ssagent-linux-arm64": {
+        "length": 16853128,
+        "hashes": {
+          "sha256": "f8dcf0146abb7237af3e7c758bf0b2f10f48d3160c3478816875ccc7ceb37cff"
+        },
+        "custom": {
+          "ssrmm": {
+            "critical": false,
+            "published_at_ms": 1796626657329,
+            "version": "0.4.30",
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      },
+      "osquery-linux-arm64": {
+        "length": 32586144,
+        "hashes": {
+          "sha256": "ec051fb880ed9a7f625a1d81c9de7f5f160cea20b1ebea223091196484f0dfe3"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793167880284,
+            "version": "5.24.0"
+          }
+        }
+      },
+      "osquery-macos-x64": {
+        "length": 44658752,
+        "hashes": {
+          "sha256": "675bd615bd479b52aa983f560b53d72b10a1bf077349e94dedb97491e3886bbc"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793167880570,
+            "version": "5.24.0"
+          }
+        }
+      },
+      "ssagent-macos-x64": {
+        "length": 22216820,
+        "hashes": {
+          "sha256": "32c73c81717c6172d9b1cfc2f211a096c29ce451cde2c25838f0fb5a5c64cbc4"
+        },
+        "custom": {
+          "ssrmm": {
+            "critical": false,
+            "published_at_ms": 1796626658007,
+            "version": "0.4.30",
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      },
+      "ssb-service-windows-x64.exe": {
+        "length": 28310528,
+        "hashes": {
+          "sha256": "1b0053294ebf76713395368282fd7104bd7bea94c39f40d0fb106fdafac76eef"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793823354445,
+            "version": "0.0.14"
+          }
+        }
+      },
+      "ssb-service-linux-x64": {
+        "length": 18780752,
+        "hashes": {
+          "sha256": "e2bed6347420d263aab84456cad7764e6f354122213920ae2d4bd19437922a29"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1793824870465,
+            "version": "0.0.14"
+          }
+        }
+      }
+    },
+    "delegations": {
+      "keys": {
+        "c29acd27ce694f5ba54042c8bec35f9964fca0524a1bb6ff3ba0e8467e121770": {
+          "keytype": "ed25519",
+          "keyval": {
+            "public": "cd9efb575ba055e7721b6396062e4b722c23c64fdaf69264fa2c11da9f81d8e8"
+          },
+          "scheme": "ed25519"
+        }
+      },
+      "roles": [
+        {
+          "name": "monitoring",
+          "keyids": [
+            "c29acd27ce694f5ba54042c8bec35f9964fca0524a1bb6ff3ba0e8467e121770"
+          ],
+          "threshold": 1,
+          "paths": [
+            "monitoring-catalog.json"
+          ],
+          "terminating": true
+        }
+      ]
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "18cfe1fede878bcecf1b42b00bb2ab24506fae2f7a2b364b368297bfc99c3998",
+      "sig": "6f8deaa7da8ebfb4950b48d7c33534b2d8d4c010803b2da02eec5cca5313f787b002ce4b77b344ba7627b40d5f730d4b2e367c75f9aee0fa0ece1558e606aa06"
+    }
+  ]
+}
