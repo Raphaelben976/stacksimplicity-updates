@@ -1,0 +1,50 @@
+{
+  "signed": {
+    "_type": "targets",
+    "spec_version": "1.0.0",
+    "version": 6,
+    "expires": "2027-06-29T19:07:21.357969Z",
+    "targets": {
+      "monitoring-catalog.json": {
+        "length": 250215,
+        "hashes": {
+          "sha256": "bc2a803b3613efc11d4e2cf4f3c07c04712a2fe104e749faa19be99912c7c1b7"
+        },
+        "custom": {
+          "ssrmm": {
+            "published_at_ms": 1795517849330,
+            "version": 5,
+            "waves": [
+              {
+                "after_hours": 0,
+                "percent": 1
+              },
+              {
+                "after_hours": 24,
+                "percent": 10
+              },
+              {
+                "after_hours": 48,
+                "percent": 50
+              },
+              {
+                "after_hours": 72,
+                "percent": 100
+              }
+            ]
+          }
+        }
+      }
+    },
+    "delegations": {
+      "keys": {},
+      "roles": []
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "c29acd27ce694f5ba54042c8bec35f9964fca0524a1bb6ff3ba0e8467e121770",
+      "sig": "a2dc6899927f92cf119d0caa129b4e3b567b6fdb633cb6e0e9596f3f6f1b245abda9fd9f66e64401ff86501d10ab5a272a9e1b8754d4b9a418eefbd5af8b5408"
+    }
+  ]
+}
